@@ -54,8 +54,7 @@ cd expense-tracker
 ```bash
 npm install
 ```
-### 3️⃣ Run backend (Spring Boot)
-  #### please find backend code here https://github.com/lohith-jalla/Expense_Manager 
+### 3️⃣ Run backend (Spring Boot) 
 ```bash
 ./mvnw spring-boot:run
 ```
